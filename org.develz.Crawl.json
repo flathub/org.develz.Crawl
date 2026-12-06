@@ -49,8 +49,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/crawl/crawl/releases/download/0.34.1/stone_soup-0.34.1-nodeps.tar.xz",
-                    "sha256": "360b5ac25913d20cd3df6c98a4a41280f3ba07e8742281a7b22341017802f3a2"
+                    "url": "https://github.com/crawl/crawl/releases/download/0.35.0/stone_soup-0.35.0-nodeps.tar.xz",
+                    "sha256": "43f1abc912365c0ea9fb96988e110616b80755cde894d8679c86f28333cc525a"
                 },
                 {
                     "type": "patch",
