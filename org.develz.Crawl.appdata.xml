@@ -42,6 +42,23 @@
   </screenshots>
   <update_contact>guillaumepoiriermorency@gmail.com</update_contact>
   <releases>
+    <release version="0.35.0" date="2026-12-03">
+      <description>
+        <p>
+          We are pleased to announce the release of Dungeon Crawl Stone Soup 0.35: “Winds of Chaos”
+        </p>
+        <p>
+          Major DCSS 0.35 features:
+        </p>
+        <ul>
+          <li>A new species: Gale Centaurs, customisable descendants of the Four Winds.</li>
+          <li>Two new shapeshifting backgrounds: Mystics and Stalkers.</li>
+          <li>A new portal: Gulch.</li>
+          <li>Xom has gotten a major overhaul and many other gods have received adjustments.</li>
+          <li>Many new unrands can be found throughout the Dungeon.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.34.1" date="2026-05-31">
       <description>
         <p>
@@ -71,7 +88,7 @@
           <li>New clua functions for checking visibility between cells: view.cell_see_cell_no_trans(), view.cell_see_cell_solid(), and view.cell_see_cell_solid_see().</li>
           <li>36 other bug fixes, interface improvements, and documentation updates.</li>
         </ul>
-    </description>
+      </description>
     </release>
     <release version="0.34.0" date="2026-02-05">
       <description>
